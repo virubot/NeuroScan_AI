@@ -1,0 +1,192 @@
+{
+  "model_name": "NeuroScanCNN",
+  "architecture": "custom_cnn",
+  "model_version": "custom_cnn-v1-20261203101555",
+  "dataset_source": "imagesoasis-sample",
+  "verified_trained": true,
+  "class_labels": [
+    "Non-demented",
+    "Very mild dementia",
+    "Mild dementia",
+    "Moderate dementia"
+  ],
+  "splits": {
+    "train_samples": 683,
+    "val_samples": 219,
+    "test_samples": 98,
+    "train_patients": 168,
+    "val_patients": 36,
+    "test_patients": 36,
+    "patient_level_isolation": true
+  },
+  "test_metrics": {
+    "accuracy": 0.47959183673469385,
+    "balanced_accuracy": 0.4273296878560036,
+    "precision_macro": 0.43916571933813314,
+    "recall_macro": 0.4273296878560036,
+    "f1_macro": 0.4254166666666667,
+    "roc_auc_ovr": null,
+    "confusion_matrix": [
+      [
+        31,
+        7,
+        6,
+        0
+      ],
+      [
+        22,
+        11,
+        2,
+        0
+      ],
+      [
+        3,
+        11,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "per_class": {
+      "Non-demented": {
+        "precision": 0.5535714285714286,
+        "recall": 0.7045454545454546,
+        "f1-score": 0.62,
+        "support": 44.0
+      },
+      "Very mild dementia": {
+        "precision": 0.3793103448275862,
+        "recall": 0.3142857142857143,
+        "f1-score": 0.34375,
+        "support": 35.0
+      },
+      "Mild dementia": {
+        "precision": 0.38461538461538464,
+        "recall": 0.2631578947368421,
+        "f1-score": 0.3125,
+        "support": 19.0
+      },
+      "accuracy": 0.47959183673469385,
+      "macro avg": {
+        "precision": 0.43916571933813314,
+        "recall": 0.4273296878560036,
+        "f1-score": 0.4254166666666667,
+        "support": 98.0
+      },
+      "weighted avg": {
+        "precision": 0.4585785432020477,
+        "recall": 0.47959183673469385,
+        "f1-score": 0.4617219387755102,
+        "support": 98.0
+      }
+    }
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2304,
+      "val_loss": 2.7526,
+      "val_accuracy": 0.1872
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9619,
+      "val_loss": 3.1609,
+      "val_accuracy": 0.1461
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8485,
+      "val_loss": 4.5597,
+      "val_accuracy": 0.2603
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7234,
+      "val_loss": 4.2121,
+      "val_accuracy": 0.2785
+    }
+  ],
+  "model_comparison": [
+    {
+      "model_name": "custom_cnn",
+      "accuracy": 0.47959183673469385,
+      "balanced_accuracy": 0.4273296878560036,
+      "precision_macro": 0.43916571933813314,
+      "recall_macro": 0.4273296878560036,
+      "f1_macro": 0.4254166666666667,
+      "roc_auc_ovr": null,
+      "confusion_matrix": [
+        [
+          31,
+          7,
+          6,
+          0
+        ],
+        [
+          22,
+          11,
+          2,
+          0
+        ],
+        [
+          3,
+          11,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "Non-demented": {
+          "precision": 0.5535714285714286,
+          "recall": 0.7045454545454546,
+          "f1-score": 0.62,
+          "support": 44.0
+        },
+        "Very mild dementia": {
+          "precision": 0.3793103448275862,
+          "recall": 0.3142857142857143,
+          "f1-score": 0.34375,
+          "support": 35.0
+        },
+        "Mild dementia": {
+          "precision": 0.38461538461538464,
+          "recall": 0.2631578947368421,
+          "f1-score": 0.3125,
+          "support": 19.0
+        },
+        "accuracy": 0.47959183673469385,
+        "macro avg": {
+          "precision": 0.43916571933813314,
+          "recall": 0.4273296878560036,
+          "f1-score": 0.4254166666666667,
+          "support": 98.0
+        },
+        "weighted avg": {
+          "precision": 0.4585785432020477,
+          "recall": 0.47959183673469385,
+          "f1-score": 0.4617219387755102,
+          "support": 98.0
+        }
+      },
+      "epochs_ran": 4
+    }
+  ],
+  "visualizations": {
+    "confusion_matrix": "cnn_confusion_matrix.png",
+    "training_curves": "cnn_training_curves.png",
+    "model_comparison": "cnn_model_comparison.png"
+  },
+  "trained_at": "2026-12-03T10:15:56.002429+00:00"
+}

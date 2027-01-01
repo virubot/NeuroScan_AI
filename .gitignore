@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+.env
+.env.local
+.pytest_cache/
+*.log
+datasets/
+backend/neuroscan.db
+brag-output/work/
